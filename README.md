@@ -1,272 +1,65 @@
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=viniciuscribeiro&show_icons=true&count_private=true&hide_border=true&theme=radical" alt="Vinicius Cordeiro Ribeiro github stats"/> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciuscribeiro&layout=compact&hide_border=true&theme=radical"/>
-</div>
+# Vinícius Cordeiro Ribeiro — Analista de Dados e Desenvolvedor
 
-<!-- <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=viniciuscribeiro&theme=radical&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
-</p> -->
+📍 Valparaíso de Goiás, GO, Brasil · Inglês avançado
 
-<br/>
- 
-### 🤖 Languages and Technologies:
-<img 
-    align="left" 
-    alt="HTML5"
-    title="HTML5" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS3"
-    title="CSS3" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-/>
+Analista de dados e desenvolvedor com experiência em análise de dados, automação e desenvolvimento de sistemas em produção, unindo visão de negócio, gestão e engenharia de software.
 
-<img 
-    align="left" 
-    alt="python"
-    title="python" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Node.js"
-    title="Node.js" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
-/>
+## 🎓 Formação
 
-<img 
-    align="left" 
-    alt="Express.js"
-    title="Express.js" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
-/>
+- **Ciência da Computação** — IESB (concluída em dezembro de 2026)
 
-<img 
-    align="left" 
-    alt="Java"
-    title="Java" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
-/>
-<img 
-    align="left" 
-    alt="JavaScript"
-    title="JavaScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="C"
-    title="C" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
-/>
+## 💼 Experiência profissional
 
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
+### SSP/DF — Chefe do Núcleo de Pesquisa de Preços e Análise de Mercado
 
-<img 
-    align="left" 
-    alt="MongoDB"
-    title="MongoDB" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
-/>
+- Gestão de equipe e condução de pesquisas de mercado
+- Elaboração de relatórios gerenciais para apoio à tomada de decisão
+- Análise de dados com **Power BI, Power Query, SQL e Python**
+- Desenvolvimento de automações para otimizar processos
+- Atuação com **PMO, OKRs e KPIs**
 
-<img 
-    align="left" 
-    alt="PostgreSQL"
-    title="PostgreSQL" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
-/>
-<img 
-    align="left" 
-    alt="MySQL"
-    title="MySQL" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
-/>
-          
-<br>
-<br>
- 
-### Tools:
+## 🚀 Projetos em produção
 
-<img 
-    align="left" 
-    alt="Visual Studio"
-    title="Visual Studio" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" 
-/>
+### Plataforma social de relacionamento e interação
+Node.js, TypeScript, Firebase, Cloud Functions e Firestore, com APIs REST, autenticação, notificações, pagamentos e processamento assíncrono.
 
-<img 
-    align="left" 
-    alt="Visual Studio Code"
-    title="Visual Studio Code" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" 
-/>
+### Sistema de gestão financeira
+Node.js, TypeScript, PostgreSQL e Supabase, com controle de permissões, gestão de transações e foco em consistência de dados.
 
-<img 
-    align="left" 
-    alt="Git"
-    title="Git" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
+### Sistema de gestão empresarial (2023–2026)
+C#/.NET, ASP.NET Core Web API (JWT e Swagger), SQL Server, Angular, Entity Framework Core e Docker, aplicando SOLID e Clean Architecture.
 
-<img 
-    align="left" 
-    alt="GitHub"
-    title="GitHub" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
-/>
+### Plataforma de integração e automação de dados
+Python, Django REST Framework, PostgreSQL, Celery, Redis, Docker e Pandas.
 
-<img 
-    align="left" 
-    alt="Windows"
-    title="Windows" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" 
-/>
+## 🛠️ Stack principal
 
-<img 
-    align="left" 
-    alt="microsoft-office"
-    title="microsoft-office" 
-    width="30px" 
-    style="padding-right: 10px;" 
-   src="https://www.svgrepo.com/show/504591/microsoft-office.svg"
-/>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-<img 
-    align="left" 
-    alt="Linux"
-    title="Linux" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" 
-/>
+Power BI · SQL · Python · Node.js/TypeScript · C#/.NET · ASP.NET Core · Angular · PostgreSQL · SQL Server · Docker · Git · APIs REST · Excel avançado · Power Query
 
-<img 
-    align="left" 
-    alt="Ubunto"
-    title="Ubunto" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg"
-/>
+## 📚 Conhecimentos
 
+- Apache Kafka e arquitetura orientada a eventos
+- Kubernetes
+- CI/CD com GitHub Actions
 
-<br>
-<br>
+## 🎯 O que busco
 
- 
-### Other Knowledge:
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
-/>
+Oportunidades **remotas** (aceito híbrido/presencial em Brasília), em regime **CLT ou PJ**, com **início imediato**.
 
-<img 
-    align="left" 
-    alt="Figma"
-    title="Figma" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"
-/>
-<img 
-    align="left" 
-    alt="MySQL"
-    title="MySQL" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
-/>
+## 📫 Contato
 
-<br>
-<br>
-  
-### Studying in this moment:
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="JavaScript"
-    title="JavaScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Express.js"
-    title="Express.js" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
-/>
-
-<img 
-    align="left" 
-    alt="Node.js"
-    title="Node.js" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
-/>
-
-<br>
-<br>
-
-## Contato:
-[![E-mail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](viniciuscordeiroribeiro@gmail.com)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viniciuscordeiroribeiro/)&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/xvine.sz/)&nbsp;
-
+- **E-mail:** [viniciuscordeiroribeiro@gmail.com](mailto:viniciuscordeiroribeiro@gmail.com)
+- **LinkedIn:** [linkedin.com/in/viniciuscordeiroribeiro](https://www.linkedin.com/in/viniciuscordeiroribeiro/)
