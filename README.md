@@ -1,65 +1,84 @@
-# Vinícius Cordeiro Ribeiro — Analista de Dados e Desenvolvedor
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/capa-escuro.svg">
+  <img src="./assets/capa-claro.svg" width="100%" alt="Vinícius Cordeiro Ribeiro · Engenharia de software, dados e IA aplicada">
+</picture>
 
-📍 Valparaíso de Goiás, GO, Brasil · Inglês avançado
+# Vinícius Cordeiro Ribeiro
 
-Analista de dados e desenvolvedor com experiência em análise de dados, automação e desenvolvimento de sistemas em produção, unindo visão de negócio, gestão e engenharia de software.
+**Desenvolvedor full stack e analista de dados** · Valparaíso de Goiás, Brasil · Inglês avançado
 
-## 🎓 Formação
+Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma transação assim que ela chega? São perguntas que explorei em código. Construí um chat que recupera trechos de documentos para um modelo de linguagem e um painel em que eventos passam por uma fila antes de chegar à tela. No setor público, uso dados de mercado para outra decisão concreta: fundamentar pesquisas de preços.
 
-- **Ciência da Computação** — IESB (concluída em dezembro de 2026)
+[LinkedIn](https://www.linkedin.com/in/viniciuscordeiroribeiro/) · [E-mail profissional](mailto:viniciuscordeiroribeiro@gmail.com) · [English profile](#english)
 
-## 💼 Experiência profissional
+## Projetos que você pode explorar
 
-### SSP/DF — Chefe do Núcleo de Pesquisa de Preços e Análise de Mercado
+| Projeto | O que observar no código |
+| --- | --- |
+| [Agente de refatoração](https://github.com/viniciuscribeiro/agente-cli-refatoracao) | A CLI em Python lê um arquivo, envia o código ao Gemini com instruções de tipagem e documentação e grava a resposta em outro arquivo. |
+| [Painel de dados em tempo real](https://github.com/viniciuscribeiro/real-time-data-dashboard) | Um produtor Python gera transações simuladas. Um consumidor Node.js lê a fila RabbitMQ, grava no MongoDB e envia as atualizações ao React por Socket.IO. |
+| [Tech Store · DevOps](https://github.com/viniciuscribeiro/tech-store-devops) | A API Node.js, o frontend React e a recomendação em FastAPI têm imagens Docker próprias. O workflow de publicação permite acompanhar cada build. |
+| [MiniORM em TypeScript](https://github.com/viniciuscribeiro/mini-orm-typescript) | Um projeto acadêmico para entender um ORM por dentro. Acompanhe uma chamada de `User.where()` do modelo até o construtor de consultas e o driver SQLite. |
+| [Arquitetura distribuída com Docker](https://github.com/viniciuscribeiro/arquitetura-distribuida-docker) | O DNS distribui os acessos entre instâncias Flask. As sessões ficam no Redis para que o usuário possa mudar de instância sem perder o login. |
 
-- Gestão de equipe e condução de pesquisas de mercado
-- Elaboração de relatórios gerenciais para apoio à tomada de decisão
-- Análise de dados com **Power BI, Power Query, SQL e Python**
-- Desenvolvimento de automações para otimizar processos
-- Atuação com **PMO, OKRs e KPIs**
+### IA aplicada
 
-## 🚀 Projetos em produção
+**Busca em documentos.** Implementei um protótipo de RAG com painel React, processamento de PDF e texto, LangChain.js e busca vetorial no Supabase. O chat de teste e o webhook de mensagens reutilizam a função que recupera contexto e consulta o LLM. Nesse projeto trabalhei com embeddings, engenharia de prompts e integração de APIs.
 
-### Plataforma social de relacionamento e interação
-Node.js, TypeScript, Firebase, Cloud Functions e Firestore, com APIs REST, autenticação, notificações, pagamentos e processamento assíncrono.
+**Visão computacional.** No TCC de Ciência da Computação do IESB, participei do desenvolvimento e avaliação de um detector de equipamentos de proteção individual com YOLOv8m. O protótipo em Python processa vídeo quadro a quadro. Na avaliação do artigo, a equipe obteve **mAP@50 de 0,76**, **mAP@50–95 de 0,47**, precisão de 0,69 e recall de 0,79. Para a classe capacete, o recall foi de **91,2%**.
 
-### Sistema de gestão financeira
-Node.js, TypeScript, PostgreSQL e Supabase, com controle de permissões, gestão de transações e foco em consistência de dados.
+## Experiência e sistemas desenvolvidos
 
-### Sistema de gestão empresarial (2023–2026)
-C#/.NET, ASP.NET Core Web API (JWT e Swagger), SQL Server, Angular, Entity Framework Core e Docker, aplicando SOLID e Clean Architecture.
+**SSP/DF · Chefe do Núcleo de Pesquisa de Preços e Análise de Mercado.** Gestão de equipe e pesquisa de mercado, da coleta das referências à elaboração dos relatórios gerenciais. Trabalho com Power BI, Power Query, SQL e Python para organizar dados e automatizar rotinas. A experiência inclui acompanhamento de entregas e indicadores com PMO, OKRs, KPIs, Scrum e Kanban.
 
-### Plataforma de integração e automação de dados
-Python, Django REST Framework, PostgreSQL, Celery, Redis, Docker e Pandas.
+| Sistema | Escopo técnico |
+| --- | --- |
+| Plataforma social de relacionamento e interação · em produção | APIs REST em Node.js e TypeScript, Firebase Cloud Functions e Firestore. Autenticação, notificações, pagamentos e processamento assíncrono. |
+| Sistema de gestão financeira · em produção | Node.js, TypeScript, PostgreSQL e Supabase. Gestão de transações, permissões de acesso e consistência de dados. |
+| Sistema de gestão empresarial · 2023–2026 | C#/.NET, ASP.NET Core Web API com JWT e Swagger, Angular, Entity Framework Core e SQL Server. Docker, SOLID e Clean Architecture. |
+| Plataforma de integração e automação de dados | APIs em Django REST Framework, tarefas em segundo plano com Celery e Redis, PostgreSQL, Pandas e Docker. |
 
-## 🛠️ Stack principal
+## Ferramentas e conhecimentos
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+<p>
+  <img src="./assets/python.svg" width="32" alt="Python"> &nbsp;
+  <img src="./assets/typescript.svg" width="32" alt="TypeScript"> &nbsp;
+  <img src="./assets/dotnetcore.svg" width="32" alt=".NET"> &nbsp;
+  <img src="./assets/react.svg" width="32" alt="React"> &nbsp;
+  <img src="./assets/postgresql.svg" width="32" alt="PostgreSQL"> &nbsp;
+  <img src="./assets/docker.svg" width="38" alt="Docker">
+</p>
 
-Power BI · SQL · Python · Node.js/TypeScript · C#/.NET · ASP.NET Core · Angular · PostgreSQL · SQL Server · Docker · Git · APIs REST · Excel avançado · Power Query
+| Área | Tecnologias e práticas |
+| --- | --- |
+| Desenvolvimento | Python, C#/.NET, Node.js, TypeScript, JavaScript, Java e C. React, Angular, Express, Django REST Framework, ASP.NET Core, HTML5, CSS3 e Figma. |
+| Dados e BI | SQL, PostgreSQL, SQL Server, MySQL, SQLite, MongoDB, Firestore, Pandas, Power BI, Power Query e Excel avançado. |
+| Arquitetura e entrega | APIs REST, microsserviços, sistemas distribuídos, autenticação e autorização, processamento assíncrono, RabbitMQ, Redis, Docker, Git, GitHub e CI/CD com GitHub Actions. Conhecimentos em Apache Kafka e Kubernetes. |
+| Ambiente de trabalho | Visual Studio, Visual Studio Code, Windows, Linux, Ubuntu e Microsoft Office. |
 
-## 📚 Conhecimentos
+**Formação:** Ciência da Computação, IESB · dezembro de 2026. Certificações em Python, Java, JavaScript/TypeScript, C e desenvolvimento web disponíveis no LinkedIn.
 
-- Apache Kafka e arquitetura orientada a eventos
-- Kubernetes
-- CI/CD com GitHub Actions
+**Oportunidades:** desenvolvimento backend ou full stack, dados, BI e automação. Preferência por trabalho remoto, com disponibilidade para híbrido ou presencial em Brasília, CLT ou PJ e início imediato.
 
-## 🎯 O que busco
+## Atividade no GitHub
 
-Oportunidades **remotas** (aceito híbrido/presencial em Brasília), em regime **CLT ou PJ**, com **início imediato**.
+Em 12 de dezembro de 2026, o perfil reunia **41 repositórios públicos**, incluindo três forks. Entre as linguagens principais classificadas pelo GitHub estavam JavaScript (12 repositórios), HTML (8), TypeScript (6) e Python (5). A contagem considera uma linguagem principal por repositório.
 
-## 📫 Contato
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+  <img src="./assets/snake-light.svg" width="100%" alt="Cobrinha percorrendo as contribuições públicas reais de viniciuscribeiro ao longo do ano">
+</picture>
 
-- **E-mail:** [viniciuscordeiroribeiro@gmail.com](mailto:viniciuscordeiroribeiro@gmail.com)
-- **LinkedIn:** [linkedin.com/in/viniciuscordeiroribeiro](https://www.linkedin.com/in/viniciuscordeiroribeiro/)
+[Ver calendário de contribuições](https://github.com/viniciuscribeiro?tab=overview) · [Explorar os repositórios](https://github.com/viniciuscribeiro?tab=repositories)
+
+<a id="english"></a>
+
+## English
+
+I’m a full-stack developer and data analyst based in Brazil. My work connects backend engineering, business intelligence and applied AI. At SSP/DF, I have led a market research and pricing team, combining SQL, Python and Power BI with the practical work of comparing prices and preparing management reports.
+
+My production work includes a social platform and a financial management system. My projects also include a document-retrieval chat, a Gemini-powered refactoring CLI, an event-driven dashboard and a business management system built with C#/.NET, Angular and SQL Server. For my Computer Science degree at IESB, I co-authored a study on protective equipment detection with YOLOv8m. The model achieved 0.76 mAP@50 and 91.2% recall for hard hats in the reported evaluation.
+
+I speak advanced English and am available to start immediately. I’m open to remote opportunities in backend or full-stack development, BI, data and automation, as well as hybrid or on-site roles in Brasília.
+
+[LinkedIn](https://www.linkedin.com/in/viniciuscordeiroribeiro/) · [Email](mailto:viniciuscordeiroribeiro@gmail.com) · [Instagram](https://www.instagram.com/xvine.sz/)
