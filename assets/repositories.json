@@ -3,14 +3,14 @@
   "languages": {
     "C": 1,
     "C++": 1,
-    "HTML": 8,
+    "HTML": 9,
     "Handlebars": 1,
     "JavaScript": 12,
     "Jupyter Notebook": 1,
     "PHP": 1,
-    "Python": 6,
-    "TypeScript": 6
+    "Python": 10,
+    "TypeScript": 7
   },
-  "repositories": 41,
+  "repositories": 47,
   "through": "2026-12-13"
 }

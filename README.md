@@ -15,6 +15,33 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 
 [**Abrir o portfólio interativo ↗**](https://viniciuscribeiro.github.io/viniciuscribeiro/) · [Open the portfolio in English ↗](https://viniciuscribeiro.github.io/viniciuscribeiro/en.html)
 
+## Engenharia de IA aplicada · seis laboratórios independentes
+
+Desenvolvi estes projetos de portfólio com assistência de IA, com aplicações locais, código público, testes e documentação. As apresentações públicas são estáticas. As evidências descrevem dados sintéticos e o ambiente medido.
+
+<a href="https://github.com/viniciuscribeiro/ai-agent-orchestrator"><img src="./assets/card-agents.svg" width="48%" alt="AI Agent Orchestrator"></a>
+
+<a href="https://github.com/viniciuscribeiro/enterprise-ai-knowledge-platform"><img src="./assets/card-knowledge.svg" width="48%" alt="Enterprise AI Knowledge Platform"></a>
+
+<a href="https://github.com/viniciuscribeiro/ai-code-auditor"><img src="./assets/card-audit.svg" width="48%" alt="AI Code Auditor"></a>
+
+<a href="https://github.com/viniciuscribeiro/real-time-fraud-detection"><img src="./assets/card-fraud.svg" width="48%" alt="Real-time Fraud Detection"></a>
+
+<a href="https://github.com/viniciuscribeiro/market-intelligence-ai"><img src="./assets/card-market.svg" width="48%" alt="Market Intelligence AI"></a>
+
+<a href="https://github.com/viniciuscribeiro/ai-safety-vision"><img src="./assets/card-vision.svg" width="48%" alt="AI Safety Vision"></a>
+
+**Competências demonstradas** — FastAPI, Pydantic, asyncio, DAGs, WebSocket/SSE, SQLite/WAL, recuperação híbrida BM25/RRF, análise estática com AST, scikit-learn, ETL transacional, avaliação por IoU e testes de integração.
+
+**Explore as evidências e arquiteturas**
+
+- [AI Agent Orchestrator](https://viniciuscribeiro.github.io/ai-agent-orchestrator/) · [Código e limites](https://github.com/viniciuscribeiro/ai-agent-orchestrator) · [Validação registrada](https://github.com/viniciuscribeiro/ai-agent-orchestrator/blob/main/docs/coordinator-review.md)
+- [Enterprise AI Knowledge Platform](https://viniciuscribeiro.github.io/enterprise-ai-knowledge-platform/) · [Código e limites](https://github.com/viniciuscribeiro/enterprise-ai-knowledge-platform) · [Validação registrada](https://github.com/viniciuscribeiro/enterprise-ai-knowledge-platform/blob/main/docs/coordinator-review.md)
+- [AI Code Auditor](https://viniciuscribeiro.github.io/ai-code-auditor/) · [Código e limites](https://github.com/viniciuscribeiro/ai-code-auditor) · [Validação registrada](https://github.com/viniciuscribeiro/ai-code-auditor/blob/main/docs/coordinator-review.md)
+- [Real-time Fraud Detection](https://viniciuscribeiro.github.io/real-time-fraud-detection/) · [Código e limites](https://github.com/viniciuscribeiro/real-time-fraud-detection) · [Validação registrada](https://github.com/viniciuscribeiro/real-time-fraud-detection/blob/main/docs/coordinator-review.md)
+- [Market Intelligence AI](https://viniciuscribeiro.github.io/market-intelligence-ai/) · [Código e limites](https://github.com/viniciuscribeiro/market-intelligence-ai) · [Validação registrada](https://github.com/viniciuscribeiro/market-intelligence-ai/blob/main/docs/coordinator-review.md)
+- [AI Safety Vision](https://viniciuscribeiro.github.io/ai-safety-vision/) · [Código e limites](https://github.com/viniciuscribeiro/ai-safety-vision) · [Validação registrada](https://github.com/viniciuscribeiro/ai-safety-vision/blob/main/docs/coordinator-review.md)
+
 ## Projetos que você pode explorar
 
 <a href="https://github.com/viniciuscribeiro/real-time-data-dashboard"><img src="./assets/card-stream.svg" width="48%" alt="Painel em tempo real · Python / RabbitMQ / MongoDB / React"></a> <a href="https://github.com/viniciuscribeiro/agente-cli-refatoracao"><img src="./assets/card-refactor.svg" width="48%" alt="Agente de refatoração · Python / Gemini / CLI"></a>
@@ -88,7 +115,7 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 
 <img src="./assets/activity.svg" width="100%" alt="Contribuições públicas por mês">
 
-Em 12 de dezembro de 2026, o perfil reunia **41 repositórios públicos**, incluindo três forks. Entre as linguagens principais classificadas pelo GitHub estavam JavaScript (12 repositórios), HTML (8), TypeScript (6) e Python (5). A contagem considera uma linguagem principal por repositório.
+Em 13 de dezembro de 2026, o perfil reúne **47 repositórios públicos**, incluindo 3 forks. O gráfico apresenta as linguagens principais informadas pelo GitHub, considerando uma linguagem por repositório.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
@@ -100,6 +127,9 @@ Em 12 de dezembro de 2026, o perfil reunia **41 repositórios públicos**, inclu
 <a id="english"></a>
 
 ## English
+
+My six independent AI-assisted engineering labs demonstrate dependency-aware agent workflows, hybrid document retrieval, Python AST analysis, synthetic fraud classification, transactional price ETL and annotation-based computer vision evaluation. Their applications run locally; public GitHub Pages sites are static technical showcases. Optional Ollama inference and PPE YOLO weights require local configuration. Each repository documents tests, architecture and limitations.
+
 
 I’m a full-stack developer and data analyst based in Brazil. My work connects backend engineering, business intelligence and applied AI. At SSP/DF, I have led a market research and pricing team, combining SQL, Python and Power BI with the practical work of comparing prices and preparing management reports.
 
