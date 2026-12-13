@@ -11,7 +11,19 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 
 [LinkedIn](https://www.linkedin.com/in/viniciuscordeiroribeiro/) · [E-mail profissional](mailto:viniciuscordeiroribeiro@gmail.com) · [English profile](#english)
 
+<img src="./assets/terminal.svg" width="100%" alt="Terminal · full stack, análise de dados e IA aplicada">
+
 ## Projetos que você pode explorar
+
+<a href="https://github.com/viniciuscribeiro/real-time-data-dashboard"><img src="./assets/card-stream.svg" width="48%" alt="Painel em tempo real · Python / RabbitMQ / MongoDB / React"></a> <a href="https://github.com/viniciuscribeiro/agente-cli-refatoracao"><img src="./assets/card-refactor.svg" width="48%" alt="Agente de refatoração · Python / Gemini / CLI"></a>
+
+<a href="https://github.com/viniciuscribeiro/tech-store-devops"><img src="./assets/card-store.svg" width="48%" alt="Tech Store · React / Node.js / FastAPI / Docker"></a> <a href="https://github.com/viniciuscribeiro/mini-orm-typescript"><img src="./assets/card-orm.svg" width="48%" alt="MiniORM · TypeScript / SQLite"></a>
+
+<a href="https://github.com/viniciuscribeiro/arquitetura-distribuida-docker"><img src="./assets/card-mesh.svg" width="48%" alt="Arquitetura distribuída · Flask / DNS / Redis / Docker"></a>
+
+<details>
+<summary>O que observar no código de cada projeto</summary>
+
 
 | Projeto | O que observar no código |
 | --- | --- |
@@ -20,6 +32,8 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 | [Tech Store · DevOps](https://github.com/viniciuscribeiro/tech-store-devops) | A API Node.js, o frontend React e a recomendação em FastAPI têm imagens Docker próprias. O workflow de publicação permite acompanhar cada build. |
 | [MiniORM em TypeScript](https://github.com/viniciuscribeiro/mini-orm-typescript) | Um projeto acadêmico para entender um ORM por dentro. Acompanhe uma chamada de `User.where()` do modelo até o construtor de consultas e o driver SQLite. |
 | [Arquitetura distribuída com Docker](https://github.com/viniciuscribeiro/arquitetura-distribuida-docker) | O DNS distribui os acessos entre instâncias Flask. As sessões ficam no Redis para que o usuário possa mudar de instância sem perder o login. |
+
+</details>
 
 ### IA aplicada
 
@@ -39,6 +53,8 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 | Plataforma de integração e automação de dados | APIs em Django REST Framework, tarefas em segundo plano com Celery e Redis, PostgreSQL, Pandas e Docker. |
 
 ## Ferramentas e conhecimentos
+
+<img src="./assets/skills.svg" width="100%" alt="Backend, interfaces, dados e BI, infraestrutura">
 
 <p>
   <img src="./assets/python.svg" width="32" alt="Python"> &nbsp;
@@ -61,6 +77,8 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 **Oportunidades:** desenvolvimento backend ou full stack, dados, BI e automação. Preferência por trabalho remoto, com disponibilidade para híbrido ou presencial em Brasília, CLT ou PJ e início imediato.
 
 ## Atividade no GitHub
+
+<img src="./assets/activity.svg" width="100%" alt="Contribuições públicas por mês">
 
 Em 12 de dezembro de 2026, o perfil reunia **41 repositórios públicos**, incluindo três forks. Entre as linguagens principais classificadas pelo GitHub estavam JavaScript (12 repositórios), HTML (8), TypeScript (6) e Python (5). A contagem considera uma linguagem principal por repositório.
 

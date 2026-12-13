@@ -1,0 +1,311 @@
+[
+ {
+  "id": "stream",
+  "pt": "Painel em tempo real",
+  "en": "Real-time dashboard",
+  "groupPt": "Dados",
+  "groupEn": "Data",
+  "tech": "Python / RabbitMQ / MongoDB / React",
+  "descPt": "Transações simuladas passam pela fila, são persistidas e chegam à tela por Socket.IO.",
+  "descEn": "Simulated transactions cross a queue, are persisted and reach the screen over Socket.IO.",
+  "repo": "real-time-data-dashboard",
+  "nodes": [
+   "Python",
+   "RabbitMQ",
+   "Node.js",
+   "MongoDB",
+   "React"
+  ],
+  "stepsPt": [
+   "Gera uma transação simulada.",
+   "Retém o evento até o consumo.",
+   "Consome a fila e transmite pelo Socket.IO.",
+   "Armazena as transações.",
+   "Recebe eventos e atualiza o painel."
+  ],
+  "stepsEn": [
+   "Generates a simulated transaction.",
+   "Queues the event for consumption.",
+   "Consumes the queue and emits via Socket.IO.",
+   "Persists transactions.",
+   "Receives events and refreshes the dashboard."
+  ],
+  "pos": [
+   [
+    56,
+    112
+   ],
+   [
+    174,
+    112
+   ],
+   [
+    298,
+    112
+   ],
+   [
+    445,
+    61
+   ],
+   [
+    445,
+    159
+   ]
+  ],
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ]
+ },
+ {
+  "id": "refactor",
+  "pt": "Agente de refatoração",
+  "en": "Refactoring CLI",
+  "groupPt": "IA",
+  "groupEn": "AI",
+  "tech": "Python / Gemini / CLI",
+  "descPt": "Uma CLI propõe tipagem e documentação e grava a resposta em uma cópia para revisão.",
+  "descEn": "A CLI requests type hints and documentation and writes a separate file for review.",
+  "repo": "agente-cli-refatoracao",
+  "nodes": [
+   "Arquivo",
+   "Python CLI",
+   "Gemini",
+   "Cópia"
+  ],
+  "stepsPt": [
+   "Lê o arquivo de entrada.",
+   "Monta as instruções de tipagem e documentação.",
+   "Propõe a refatoração.",
+   "Grava o resultado para revisão."
+  ],
+  "stepsEn": [
+   "Reads the source file.",
+   "Builds the type and documentation instructions.",
+   "Proposes the refactor.",
+   "Writes the result for review."
+  ],
+  "pos": [
+   [
+    57,
+    130
+   ],
+   [
+    180,
+    87
+   ],
+   [
+    318,
+    130
+   ],
+   [
+    450,
+    84
+   ]
+  ],
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ]
+ },
+ {
+  "id": "store",
+  "pt": "Tech Store",
+  "en": "Tech Store",
+  "groupPt": "Infra",
+  "groupEn": "Infra",
+  "tech": "React / Node.js / FastAPI / Docker",
+  "descPt": "Interface, API e recomendações têm imagens Docker próprias, publicadas por workflow.",
+  "descEn": "The frontend, API and recommender have separate Docker images published by a workflow.",
+  "repo": "tech-store-devops",
+  "nodes": [
+   "React",
+   "Node.js",
+   "FastAPI",
+   "Docker"
+  ],
+  "stepsPt": [
+   "Apresenta a loja.",
+   "Atende as rotas da aplicação.",
+   "Oferece recomendações.",
+   "Empacota os três serviços em imagens independentes."
+  ],
+  "stepsEn": [
+   "Renders the storefront.",
+   "Serves application routes.",
+   "Provides recommendations.",
+   "Packages the three services into independent images."
+  ],
+  "pos": [
+   [
+    77,
+    56
+   ],
+   [
+    77,
+    114
+   ],
+   [
+    77,
+    172
+   ],
+   [
+    390,
+    114
+   ]
+  ],
+  "edges": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    3
+   ]
+  ]
+ },
+ {
+  "id": "orm",
+  "pt": "MiniORM",
+  "en": "MiniORM",
+  "groupPt": "Dados",
+  "groupEn": "Data",
+  "tech": "TypeScript / SQLite",
+  "descPt": "Siga uma chamada de User.where() do modelo até o driver do banco.",
+  "descEn": "Follow a User.where() call from the model to the database driver.",
+  "repo": "mini-orm-typescript",
+  "nodes": [
+   "User.where()",
+   "Builder",
+   "SQLite"
+  ],
+  "stepsPt": [
+   "Recebe o filtro no modelo.",
+   "Constrói a consulta.",
+   "Executa a operação no banco."
+  ],
+  "stepsEn": [
+   "Receives the filter on the model.",
+   "Builds the query.",
+   "Runs the database operation."
+  ],
+  "pos": [
+   [
+    76,
+    144
+   ],
+   [
+    250,
+    75
+   ],
+   [
+    424,
+    144
+   ]
+  ],
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ]
+  ]
+ },
+ {
+  "id": "mesh",
+  "pt": "Arquitetura distribuída",
+  "en": "Distributed architecture",
+  "groupPt": "Infra",
+  "groupEn": "Infra",
+  "tech": "Flask / DNS / Redis / Docker",
+  "descPt": "Instâncias Flask compartilham a sessão no Redis enquanto o DNS distribui os acessos.",
+  "descEn": "Flask instances share a Redis session while DNS distributes requests.",
+  "repo": "arquitetura-distribuida-docker",
+  "nodes": [
+   "DNS",
+   "Flask A",
+   "Flask B",
+   "Redis"
+  ],
+  "stepsPt": [
+   "Distribui acessos entre instâncias.",
+   "Atende uma requisição.",
+   "Pode atender a próxima requisição.",
+   "Mantém a sessão compartilhada."
+  ],
+  "stepsEn": [
+   "Distributes traffic across instances.",
+   "Handles a request.",
+   "Can handle the next request.",
+   "Keeps the shared session."
+  ],
+  "pos": [
+   [
+    60,
+    114
+   ],
+   [
+    245,
+    61
+   ],
+   [
+    245,
+    166
+   ],
+   [
+    435,
+    114
+   ]
+  ],
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    3
+   ]
+  ]
+ }
+]

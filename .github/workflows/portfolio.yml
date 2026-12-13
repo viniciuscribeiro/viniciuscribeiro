@@ -1,0 +1,51 @@
+name: Portfolio · browser and Pages
+on:
+  push:
+    branches: [main, portfolio-v2-preview]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Calendário de contribuições']
+    types: [completed]
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-site-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  browser:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare static site
+        run: |
+          mkdir public
+          cp -r index.html site.css site.js assets public/
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory public > /tmp/portfolio-http.log 2>&1 &
+          npm install --prefix "$RUNNER_TEMP/vr-browser" --no-audit --no-fund playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/vr-browser/node_modules" node scripts/browser-check.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-evidence
+          path: evidence
+          retention-days: 3
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: public
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: browser
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/configure-pages@v5
+      - id: deployment
+        uses: actions/deploy-pages@v4

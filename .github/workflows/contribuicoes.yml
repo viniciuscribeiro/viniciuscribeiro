@@ -3,9 +3,6 @@ on:
   schedule:
     - cron: '19 6 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/contribuicoes.yml']
 permissions:
   contents: write
 concurrency:
@@ -14,31 +11,19 @@ concurrency:
 jobs:
   calendario:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
-      - name: Gerar animações do calendário real
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+      - uses: actions/checkout@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-light.svg?color_snake=#174e48&color_dots=#e9eeeb,#c1ddcb,#85b59b,#4b9279,#296d59
-            dist/snake-dark.svg?palette=github-dark&color_snake=#f5cd88&color_dots=#233337,#294b45,#37685a,#4c9277,#8ccea7
-      - name: Publicar somente quando o calendário mudar
+          ref: main
+      - name: Renderizar calendário real e publicar alterações
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
-          for image in dist/snake-{light,dark}.svg; do
-            test -s "$image"
-            python -c 'import sys, xml.etree.ElementTree as ET; assert ET.parse(sys.argv[1]).getroot().tag.endswith("}svg")' "$image"
-          done
-          gh auth setup-git
-          url="https://github.com/$GITHUB_REPOSITORY.git"
-          git clone --quiet --depth=1 --single-branch --branch main "$url" public
-          mkdir -p public/assets
-          cp dist/snake-{light,dark}.svg public/assets/
-          git -C public add -- assets/snake-light.svg assets/snake-dark.svg
-          if ! git -C public diff --cached --quiet; then
-            git -C public -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Atualiza o calendário público de contribuições'
-            git -C public push origin HEAD:refs/heads/main
+          set -eu
+          python3 scripts/activity.py
+          git add -- assets/activity.json assets/activity.svg assets/snake-dark.svg assets/snake-light.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Atualiza os gráficos a partir do calendário do GitHub'
+            git push origin HEAD:main
           fi
