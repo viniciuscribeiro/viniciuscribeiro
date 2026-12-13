@@ -43,8 +43,8 @@ def art():
     term='<rect width="1000" height="126" rx="12" fill="#101a2a"/><circle cx="25" cy="22" r="4" fill="#78e5fa"/><circle cx="40" cy="22" r="4" fill="#8399ff"/><circle cx="55" cy="22" r="4" fill="#bc96ff"/>'
     term+=label(24,62,'vinicius@portfolio  ~  $ whoami',19,'#99b3cf',400,True)
     for n,t in enumerate(['Desenvolvedor full stack','Analista de dados','IA aplicada a documentos e imagens']):
-        term+=f'<g class="t t{n}">'+label(24,104,'› '+t+' ▍',24,'#9af1ef',600,True)+'</g>'
-    term+='<style>.t{opacity:0;animation:reveal 12s infinite}.t1{animation-delay:4s}.t2{animation-delay:8s}@keyframes reveal{0%,30%{opacity:1}33%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){.t{animation:none}.t0{opacity:1}}</style>'
+        term+=f'<g class="t t{n}">'+label(24,104,'› '+t,24,'#9af1ef',600,True).replace('</text>', '<tspan class="cursor"> ▍</tspan></text>')+'</g>'
+    term+='<style>.cursor{animation:blink 1.1s steps(2,start) infinite}@keyframes blink{to{visibility:hidden}}.t{opacity:0;animation:reveal 12s infinite}.t1{animation-delay:4s}.t2{animation-delay:8s}@keyframes reveal{0%,30%{opacity:1}33%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){.t,.cursor{animation:none}.t0{opacity:1}}</style>'
     write('terminal.svg',doc(1000,126,'Terminal • full stack, análise de dados e IA aplicada',term))
 projects=[
  ('stream','Painel em tempo real','Real-time dashboard','Dados','Data','Python / RabbitMQ / MongoDB / React','Transações simuladas passam pela fila, são persistidas e chegam à tela por Socket.IO.','Simulated transactions cross a queue, are persisted and reach the screen over Socket.IO.','real-time-data-dashboard',['Python','RabbitMQ','Node.js','MongoDB','React'],['Gera uma transação simulada.','Retém o evento até o consumo.','Consome a fila e transmite pelo Socket.IO.','Armazena as transações.','Recebe eventos e atualiza o painel.'],['Generates a simulated transaction.','Queues the event for consumption.','Consumes the queue and emits via Socket.IO.','Persists transactions.','Receives events and refreshes the dashboard.']),

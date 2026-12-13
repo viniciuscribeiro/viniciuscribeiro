@@ -78,6 +78,8 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 
 ## Atividade no GitHub
 
+<img src="./assets/languages.svg" width="100%" alt="Repositórios públicos por linguagem principal">
+
 <img src="./assets/activity.svg" width="100%" alt="Contribuições públicas por mês">
 
 Em 12 de dezembro de 2026, o perfil reunia **41 repositórios públicos**, incluindo três forks. Entre as linguagens principais classificadas pelo GitHub estavam JavaScript (12 repositórios), HTML (8), TypeScript (6) e Python (5). A contagem considera uma linguagem principal por repositório.

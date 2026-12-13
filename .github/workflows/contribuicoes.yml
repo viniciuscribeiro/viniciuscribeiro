@@ -22,7 +22,8 @@ jobs:
         run: |
           set -eu
           python3 scripts/activity.py
-          git add -- assets/activity.json assets/activity.svg assets/snake-dark.svg assets/snake-light.svg
+          python3 scripts/repositories.py
+          git add -- assets/repositories.json assets/languages.svg assets/activity.json assets/activity.svg assets/snake-dark.svg assets/snake-light.svg
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Atualiza os gráficos a partir do calendário do GitHub'
             git push origin HEAD:main

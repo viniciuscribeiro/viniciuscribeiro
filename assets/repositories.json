@@ -1,0 +1,16 @@
+{
+  "forks": 3,
+  "languages": {
+    "C": 1,
+    "C++": 1,
+    "HTML": 8,
+    "Handlebars": 1,
+    "JavaScript": 12,
+    "Jupyter Notebook": 1,
+    "PHP": 1,
+    "Python": 5,
+    "TypeScript": 6
+  },
+  "repositories": 41,
+  "through": "2026-12-12"
+}

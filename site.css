@@ -5,3 +5,5 @@
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{gap:2%}nav{gap:.85rem}}
 @media(max-width:650px){main,.mast{width:92%}.mast{flex-wrap:wrap;gap:0;padding:.6rem 0}.mast nav{order:3;width:100%;justify-content:space-between;padding:.5rem 0 0}.hero{grid-template-columns:1fr;gap:1.6rem}.orb{width:min(100%,400px);justify-self:center}.globe{aspect-ratio:500/310}.cards,.skills{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:.1rem}.row .eyebrow{margin-bottom:0}.controls button{min-width:44px}.cardbody{padding:1rem}.actions{margin-top:1rem}.calendar{padding:.15rem}figcaption{font-size:11px}footer div{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}.card:hover{transform:none}}
+
+.stats-pair{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:.7rem;margin:.8rem 0}.stats-pair figure{margin:0}.stats-pair img{width:100%;height:auto;display:block;border-radius:8px}#repo-summary{color:var(--soft)}@media(max-width:650px){.stats-pair{grid-template-columns:1fr}}

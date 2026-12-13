@@ -8,6 +8,7 @@ const scheme = matchMedia('(prefers-color-scheme: dark)');
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 let projectData = [];
 let activity;
+let repositories;
 let currentProject;
 let currentStep = 0;
 let lastCommand = '';
@@ -28,6 +29,7 @@ $('#theme').onclick = () => {
 scheme.addEventListener('change', syncTheme);
 syncTheme();
 function numbers() {
+  if(repositories){const top=Object.entries(repositories.languages).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([name,n])=>name+' ('+n+')').join(', ');$('#repo-summary').textContent=repositories.repositories+say(' repositórios públicos, incluindo ',' public repositories, including ')+repositories.forks+' forks · '+top;}
   if (!activity) return;
   $('#numbers').textContent = say(
     activity.total+' contribuições em '+activity.activeDays+' dias ativos · '+activity.from+' a '+activity.through,
@@ -47,6 +49,7 @@ const dataReady = fetch('assets/projects.json').then(response => {
   if (!response.ok) throw Error('Project data unavailable');
   return response.json();
 }).then(rows => {projectData=rows;}).catch(() => {});
+fetch('assets/repositories.json').then(r=>r.ok?r.json():null).then(r=>{repositories=r;numbers();}).catch(()=>{});
 fetch('assets/activity.json').then(response => response.ok ? response.json() : null).then(data=>{activity=data;numbers();}).catch(()=>{});
 function svgElement(tag, attributes) {
   const node = document.createElementNS('http://www.w3.org/2000/svg',tag);
