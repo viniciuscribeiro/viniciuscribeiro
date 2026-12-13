@@ -7,3 +7,4 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}.card:hover{transform:none}}
 
 .stats-pair{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:.7rem;margin:.8rem 0}.stats-pair figure{margin:0}.stats-pair img{width:100%;height:auto;display:block;border-radius:8px}#repo-summary{color:var(--soft)}@media(max-width:650px){.stats-pair{grid-template-columns:1fr}}
+figcaption button:hover,figcaption button:focus-visible{background:#34496a;color:#fff;border-color:#9ae9e8}

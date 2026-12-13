@@ -22,7 +22,7 @@ const {chromium} = require('playwright-core');
         const axe = fs.readFileSync(require.resolve('axe-core/axe.min.js'),'utf8');
         await page.evaluate(axe);
         const audit = await page.evaluate(async()=>window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}}));
-        assert.deepEqual(audit.violations.map(v=>[v.id,v.nodes.map(n=>n.target)]),[]);
+        assert.deepEqual(audit.violations.map(v=>[v.id,v.nodes.map(n=>[n.target,n.failureSummary])]),[]);
         const sizeBytes=await page.evaluate(()=>performance.getEntriesByType('resource').reduce((n,r)=>n+r.encodedBodySize,0));
         console.log('WCAG automated checks passed '+size+' '+colorScheme+'; local browser resource payload '+sizeBytes+' bytes');
         await page.locator('[data-filter=refactor]').click();

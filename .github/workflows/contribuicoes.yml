@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '19 6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/contribuicoes.yml", "scripts/activity.py", "scripts/repositories.py"]
 permissions:
   contents: write
 concurrency:
