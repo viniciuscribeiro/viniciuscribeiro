@@ -97,7 +97,7 @@ function run(raw) {
   const cmd=raw.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
   let answer;
   if (/^(clear|limpar)$/.test(cmd)) {lastCommand='';answer='';}
-  else if (/project|projeto/.test(cmd)) answer=say('Explore os fluxos de cinco projetos na galeria. ','Explore five projects in the gallery. ')+all('.card h3').map(n=>n.innerText).join(' · ');
+  else if (/project|projeto/.test(cmd)) answer=say('Explore os fluxos dos projetos na galeria. ','Explore the projects in the gallery. ')+all('.card h3').map(n=>n.innerText).join(' · ');
   else if (/python|celery|django/.test(cmd)) answer=say('Usei Python no produtor de transações simuladas, na CLI de refatoração e na integração de dados com Django REST, Celery e Redis.','I used Python in the simulated transaction producer, the refactoring CLI, and data integration with Django REST, Celery and Redis.');
   else if (/yolo|tcc|pesquisa|research|visao|vision/.test(cmd)) answer=say('No TCC do IESB, nossa equipe avaliou o YOLOv8m para detectar EPIs. O artigo reporta mAP@50 de 0,76 e recall de 91,2% para capacetes.','For our IESB capstone we evaluated YOLOv8m for PPE detection. Our study reports 0.76 mAP@50 and 91.2% recall for hard hats.');
   else if (/\b(ai|ia|rag|llm|gemini)\b/.test(cmd)) answer=say('Trabalhei com busca de documentos por embeddings e LangChain.js, refatoração com Gemini e visão computacional com YOLOv8m.','I worked on document retrieval with embeddings and LangChain.js, refactoring with Gemini, and computer vision with YOLOv8m.');

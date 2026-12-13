@@ -108,3 +108,15 @@ My production work includes a social platform and a financial management system.
 I speak advanced English and am available to start immediately. I’m open to remote opportunities in backend or full-stack development, BI, data and automation, as well as hybrid or on-site roles in Brasília.
 
 [LinkedIn](https://www.linkedin.com/in/viniciuscordeiroribeiro/) · [Email](mailto:viniciuscordeiroribeiro@gmail.com) · [Instagram](https://www.instagram.com/xvine.sz/)
+
+
+## AI Engineering Portfolio · Independent labs
+
+Seis projetos independentes desenvolvidos com assistência de IA. APIs e bancos funcionam localmente; as páginas públicas são apresentações estáticas com evidências e instruções reproduzíveis. / Six independent AI-assisted projects. APIs and databases run locally; public pages provide static showcases, evidence and reproducible instructions.
+
+- **[AI Agent Orchestrator](https://github.com/viniciuscribeiro/ai-agent-orchestrator)** — DAGs, aprovação humana, memória e eventos ao vivo. Demo determinística e Ollama opcional. [Apresentação / Showcase](https://viniciuscribeiro.github.io/ai-agent-orchestrator/).
+- **[Enterprise AI Knowledge Platform](https://github.com/viniciuscribeiro/enterprise-ai-knowledge-platform)** — RAG com fontes, recuperação híbrida e isolamento por organização. Baseline lexical local. [Apresentação / Showcase](https://viniciuscribeiro.github.io/enterprise-ai-knowledge-platform/).
+- **[AI Code Auditor](https://github.com/viniciuscribeiro/ai-code-auditor)** — Auditoria estática sem executar código, importação GitHub e consulta opt-in ao OSV. [Apresentação / Showcase](https://viniciuscribeiro.github.io/ai-code-auditor/).
+- **[Real-time Fraud Detection](https://github.com/viniciuscribeiro/real-time-fraud-detection)** — Transações sintéticas, fila local, Random Forest, Isolation Forest e alertas via WebSocket. [Apresentação / Showcase](https://viniciuscribeiro.github.io/real-time-fraud-detection/).
+- **[Market Intelligence AI](https://github.com/viniciuscribeiro/market-intelligence-ai)** — ETL de preços, comparação por unidade em BRL, outliers e fontes. Dados sintéticos independentes. [Apresentação / Showcase](https://viniciuscribeiro.github.io/market-intelligence-ai/).
+- **[AI Safety Vision](https://github.com/viniciuscribeiro/ai-safety-vision)** — Caixas, stream e avaliação por anotações. Fixtures explícitas; YOLO exige pesos de EPI configurados. [Apresentação / Showcase](https://viniciuscribeiro.github.io/ai-safety-vision/).

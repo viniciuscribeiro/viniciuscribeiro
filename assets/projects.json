@@ -1,311 +1,677 @@
 [
- {
-  "id": "stream",
-  "pt": "Painel em tempo real",
-  "en": "Real-time dashboard",
-  "groupPt": "Dados",
-  "groupEn": "Data",
-  "tech": "Python / RabbitMQ / MongoDB / React",
-  "descPt": "Transações simuladas passam pela fila, são persistidas e chegam à tela por Socket.IO.",
-  "descEn": "Simulated transactions cross a queue, are persisted and reach the screen over Socket.IO.",
-  "repo": "real-time-data-dashboard",
-  "nodes": [
-   "Python",
-   "RabbitMQ",
-   "Node.js",
-   "MongoDB",
-   "React"
-  ],
-  "stepsPt": [
-   "Gera uma transação simulada.",
-   "Retém o evento até o consumo.",
-   "Consome a fila e transmite pelo Socket.IO.",
-   "Armazena as transações.",
-   "Recebe eventos e atualiza o painel."
-  ],
-  "stepsEn": [
-   "Generates a simulated transaction.",
-   "Queues the event for consumption.",
-   "Consumes the queue and emits via Socket.IO.",
-   "Persists transactions.",
-   "Receives events and refreshes the dashboard."
-  ],
-  "pos": [
-   [
-    56,
-    112
-   ],
-   [
-    174,
-    112
-   ],
-   [
-    298,
-    112
-   ],
-   [
-    445,
-    61
-   ],
-   [
-    445,
-    159
-   ]
-  ],
-  "edges": [
-   [
-    0,
-    1
-   ],
-   [
-    1,
-    2
-   ],
-   [
-    2,
-    3
-   ],
-   [
-    2,
-    4
-   ]
-  ]
- },
- {
-  "id": "refactor",
-  "pt": "Agente de refatoração",
-  "en": "Refactoring CLI",
-  "groupPt": "IA",
-  "groupEn": "AI",
-  "tech": "Python / Gemini / CLI",
-  "descPt": "Uma CLI propõe tipagem e documentação e grava a resposta em uma cópia para revisão.",
-  "descEn": "A CLI requests type hints and documentation and writes a separate file for review.",
-  "repo": "agente-cli-refatoracao",
-  "nodes": [
-   "Arquivo",
-   "Python CLI",
-   "Gemini",
-   "Cópia"
-  ],
-  "stepsPt": [
-   "Lê o arquivo de entrada.",
-   "Monta as instruções de tipagem e documentação.",
-   "Propõe a refatoração.",
-   "Grava o resultado para revisão."
-  ],
-  "stepsEn": [
-   "Reads the source file.",
-   "Builds the type and documentation instructions.",
-   "Proposes the refactor.",
-   "Writes the result for review."
-  ],
-  "pos": [
-   [
-    57,
-    130
-   ],
-   [
-    180,
-    87
-   ],
-   [
-    318,
-    130
-   ],
-   [
-    450,
-    84
-   ]
-  ],
-  "edges": [
-   [
-    0,
-    1
-   ],
-   [
-    1,
-    2
-   ],
-   [
-    2,
-    3
-   ]
-  ]
- },
- {
-  "id": "store",
-  "pt": "Tech Store",
-  "en": "Tech Store",
-  "groupPt": "Infra",
-  "groupEn": "Infra",
-  "tech": "React / Node.js / FastAPI / Docker",
-  "descPt": "Interface, API e recomendações têm imagens Docker próprias, publicadas por workflow.",
-  "descEn": "The frontend, API and recommender have separate Docker images published by a workflow.",
-  "repo": "tech-store-devops",
-  "nodes": [
-   "React",
-   "Node.js",
-   "FastAPI",
-   "Docker"
-  ],
-  "stepsPt": [
-   "Apresenta a loja.",
-   "Atende as rotas da aplicação.",
-   "Oferece recomendações.",
-   "Empacota os três serviços em imagens independentes."
-  ],
-  "stepsEn": [
-   "Renders the storefront.",
-   "Serves application routes.",
-   "Provides recommendations.",
-   "Packages the three services into independent images."
-  ],
-  "pos": [
-   [
-    77,
-    56
-   ],
-   [
-    77,
-    114
-   ],
-   [
-    77,
-    172
-   ],
-   [
-    390,
-    114
-   ]
-  ],
-  "edges": [
-   [
-    0,
-    3
-   ],
-   [
-    1,
-    3
-   ],
-   [
-    2,
-    3
-   ]
-  ]
- },
- {
-  "id": "orm",
-  "pt": "MiniORM",
-  "en": "MiniORM",
-  "groupPt": "Dados",
-  "groupEn": "Data",
-  "tech": "TypeScript / SQLite",
-  "descPt": "Siga uma chamada de User.where() do modelo até o driver do banco.",
-  "descEn": "Follow a User.where() call from the model to the database driver.",
-  "repo": "mini-orm-typescript",
-  "nodes": [
-   "User.where()",
-   "Builder",
-   "SQLite"
-  ],
-  "stepsPt": [
-   "Recebe o filtro no modelo.",
-   "Constrói a consulta.",
-   "Executa a operação no banco."
-  ],
-  "stepsEn": [
-   "Receives the filter on the model.",
-   "Builds the query.",
-   "Runs the database operation."
-  ],
-  "pos": [
-   [
-    76,
-    144
-   ],
-   [
-    250,
-    75
-   ],
-   [
-    424,
-    144
-   ]
-  ],
-  "edges": [
-   [
-    0,
-    1
-   ],
-   [
-    1,
-    2
-   ]
-  ]
- },
- {
-  "id": "mesh",
-  "pt": "Arquitetura distribuída",
-  "en": "Distributed architecture",
-  "groupPt": "Infra",
-  "groupEn": "Infra",
-  "tech": "Flask / DNS / Redis / Docker",
-  "descPt": "Instâncias Flask compartilham a sessão no Redis enquanto o DNS distribui os acessos.",
-  "descEn": "Flask instances share a Redis session while DNS distributes requests.",
-  "repo": "arquitetura-distribuida-docker",
-  "nodes": [
-   "DNS",
-   "Flask A",
-   "Flask B",
-   "Redis"
-  ],
-  "stepsPt": [
-   "Distribui acessos entre instâncias.",
-   "Atende uma requisição.",
-   "Pode atender a próxima requisição.",
-   "Mantém a sessão compartilhada."
-  ],
-  "stepsEn": [
-   "Distributes traffic across instances.",
-   "Handles a request.",
-   "Can handle the next request.",
-   "Keeps the shared session."
-  ],
-  "pos": [
-   [
-    60,
-    114
-   ],
-   [
-    245,
-    61
-   ],
-   [
-    245,
-    166
-   ],
-   [
-    435,
-    114
-   ]
-  ],
-  "edges": [
-   [
-    0,
-    1
-   ],
-   [
-    0,
-    2
-   ],
-   [
-    1,
-    3
-   ],
-   [
-    2,
-    3
-   ]
-  ]
- }
+  {
+    "id": "stream",
+    "pt": "Painel em tempo real",
+    "en": "Real-time dashboard",
+    "groupPt": "Dados",
+    "groupEn": "Data",
+    "tech": "Python / RabbitMQ / MongoDB / React",
+    "descPt": "Transações simuladas passam pela fila, são persistidas e chegam à tela por Socket.IO.",
+    "descEn": "Simulated transactions cross a queue, are persisted and reach the screen over Socket.IO.",
+    "repo": "real-time-data-dashboard",
+    "nodes": [
+      "Python",
+      "RabbitMQ",
+      "Node.js",
+      "MongoDB",
+      "React"
+    ],
+    "stepsPt": [
+      "Gera uma transação simulada.",
+      "Retém o evento até o consumo.",
+      "Consome a fila e transmite pelo Socket.IO.",
+      "Armazena as transações.",
+      "Recebe eventos e atualiza o painel."
+    ],
+    "stepsEn": [
+      "Generates a simulated transaction.",
+      "Queues the event for consumption.",
+      "Consumes the queue and emits via Socket.IO.",
+      "Persists transactions.",
+      "Receives events and refreshes the dashboard."
+    ],
+    "pos": [
+      [
+        56,
+        112
+      ],
+      [
+        174,
+        112
+      ],
+      [
+        298,
+        112
+      ],
+      [
+        445,
+        61
+      ],
+      [
+        445,
+        159
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "refactor",
+    "pt": "Agente de refatoração",
+    "en": "Refactoring CLI",
+    "groupPt": "IA",
+    "groupEn": "AI",
+    "tech": "Python / Gemini / CLI",
+    "descPt": "Uma CLI propõe tipagem e documentação e grava a resposta em uma cópia para revisão.",
+    "descEn": "A CLI requests type hints and documentation and writes a separate file for review.",
+    "repo": "agente-cli-refatoracao",
+    "nodes": [
+      "Arquivo",
+      "Python CLI",
+      "Gemini",
+      "Cópia"
+    ],
+    "stepsPt": [
+      "Lê o arquivo de entrada.",
+      "Monta as instruções de tipagem e documentação.",
+      "Propõe a refatoração.",
+      "Grava o resultado para revisão."
+    ],
+    "stepsEn": [
+      "Reads the source file.",
+      "Builds the type and documentation instructions.",
+      "Proposes the refactor.",
+      "Writes the result for review."
+    ],
+    "pos": [
+      [
+        57,
+        130
+      ],
+      [
+        180,
+        87
+      ],
+      [
+        318,
+        130
+      ],
+      [
+        450,
+        84
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "store",
+    "pt": "Tech Store",
+    "en": "Tech Store",
+    "groupPt": "Infra",
+    "groupEn": "Infra",
+    "tech": "React / Node.js / FastAPI / Docker",
+    "descPt": "Interface, API e recomendações têm imagens Docker próprias, publicadas por workflow.",
+    "descEn": "The frontend, API and recommender have separate Docker images published by a workflow.",
+    "repo": "tech-store-devops",
+    "nodes": [
+      "React",
+      "Node.js",
+      "FastAPI",
+      "Docker"
+    ],
+    "stepsPt": [
+      "Apresenta a loja.",
+      "Atende as rotas da aplicação.",
+      "Oferece recomendações.",
+      "Empacota os três serviços em imagens independentes."
+    ],
+    "stepsEn": [
+      "Renders the storefront.",
+      "Serves application routes.",
+      "Provides recommendations.",
+      "Packages the three services into independent images."
+    ],
+    "pos": [
+      [
+        77,
+        56
+      ],
+      [
+        77,
+        114
+      ],
+      [
+        77,
+        172
+      ],
+      [
+        390,
+        114
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "orm",
+    "pt": "MiniORM",
+    "en": "MiniORM",
+    "groupPt": "Dados",
+    "groupEn": "Data",
+    "tech": "TypeScript / SQLite",
+    "descPt": "Siga uma chamada de User.where() do modelo até o driver do banco.",
+    "descEn": "Follow a User.where() call from the model to the database driver.",
+    "repo": "mini-orm-typescript",
+    "nodes": [
+      "User.where()",
+      "Builder",
+      "SQLite"
+    ],
+    "stepsPt": [
+      "Recebe o filtro no modelo.",
+      "Constrói a consulta.",
+      "Executa a operação no banco."
+    ],
+    "stepsEn": [
+      "Receives the filter on the model.",
+      "Builds the query.",
+      "Runs the database operation."
+    ],
+    "pos": [
+      [
+        76,
+        144
+      ],
+      [
+        250,
+        75
+      ],
+      [
+        424,
+        144
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "mesh",
+    "pt": "Arquitetura distribuída",
+    "en": "Distributed architecture",
+    "groupPt": "Infra",
+    "groupEn": "Infra",
+    "tech": "Flask / DNS / Redis / Docker",
+    "descPt": "Instâncias Flask compartilham a sessão no Redis enquanto o DNS distribui os acessos.",
+    "descEn": "Flask instances share a Redis session while DNS distributes requests.",
+    "repo": "arquitetura-distribuida-docker",
+    "nodes": [
+      "DNS",
+      "Flask A",
+      "Flask B",
+      "Redis"
+    ],
+    "stepsPt": [
+      "Distribui acessos entre instâncias.",
+      "Atende uma requisição.",
+      "Pode atender a próxima requisição.",
+      "Mantém a sessão compartilhada."
+    ],
+    "stepsEn": [
+      "Distributes traffic across instances.",
+      "Handles a request.",
+      "Can handle the next request.",
+      "Keeps the shared session."
+    ],
+    "pos": [
+      [
+        60,
+        114
+      ],
+      [
+        245,
+        61
+      ],
+      [
+        245,
+        166
+      ],
+      [
+        435,
+        114
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "agents",
+    "pt": "AI Agent Orchestrator",
+    "en": "AI Agent Orchestrator",
+    "groupPt": "IA",
+    "groupEn": "AI",
+    "tech": "Python / FastAPI / React / TypeScript / SQLite",
+    "descPt": "DAGs, aprovação humana, memória e eventos ao vivo. Demo determinística e Ollama opcional.",
+    "descEn": "DAGs, human approval, memory and live events. Deterministic demo and optional Ollama.",
+    "repo": "ai-agent-orchestrator",
+    "nodes": [
+      "React",
+      "FastAPI",
+      "DAG",
+      "SQLite"
+    ],
+    "stepsPt": [
+      "Configura agentes e dependências.",
+      "Autentica chamadas e valida o fluxo.",
+      "Executa ramos paralelos e aguarda aprovações.",
+      "Persiste eventos, execuções e memória."
+    ],
+    "stepsEn": [
+      "Configures agents and dependencies.",
+      "Authenticates requests and validates the workflow.",
+      "Executes parallel branches and waits for approvals.",
+      "Persists events, runs and memory."
+    ],
+    "pos": [
+      [
+        65,
+        112
+      ],
+      [
+        190,
+        112
+      ],
+      [
+        315,
+        112
+      ],
+      [
+        445,
+        112
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "knowledge",
+    "pt": "Enterprise AI Knowledge Platform",
+    "en": "Enterprise AI Knowledge Platform",
+    "groupPt": "IA",
+    "groupEn": "AI",
+    "tech": "Python / FastAPI / React / TypeScript / SQLite",
+    "descPt": "RAG com fontes, recuperação híbrida e isolamento por organização. Baseline lexical local.",
+    "descEn": "Source-grounded RAG, hybrid retrieval and organization isolation. Local lexical baseline.",
+    "repo": "enterprise-ai-knowledge-platform",
+    "nodes": [
+      "Documentos",
+      "FastAPI",
+      "BM25 / RRF",
+      "SQLite"
+    ],
+    "stepsPt": [
+      "Recebe textos, Markdown e PDFs autorizados.",
+      "Autentica a sessão e aplica o tenant.",
+      "Combina busca lexical e vetores; ordena trechos.",
+      "Persiste documentos, chunks e conversas."
+    ],
+    "stepsEn": [
+      "Receives authorized text, Markdown and PDF files.",
+      "Authenticates the session and applies tenant scope.",
+      "Combines lexical and vector search; ranks excerpts.",
+      "Persists documents, chunks and conversations."
+    ],
+    "pos": [
+      [
+        65,
+        112
+      ],
+      [
+        190,
+        112
+      ],
+      [
+        315,
+        112
+      ],
+      [
+        445,
+        112
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "audit",
+    "pt": "AI Code Auditor",
+    "en": "AI Code Auditor",
+    "groupPt": "IA",
+    "groupEn": "AI",
+    "tech": "Python / FastAPI / React / TypeScript / SQLite",
+    "descPt": "Auditoria estática sem executar código, importação GitHub e consulta opt-in ao OSV.",
+    "descEn": "Static auditing without code execution, GitHub import and opt-in OSV queries.",
+    "repo": "ai-code-auditor",
+    "nodes": [
+      "Código",
+      "AST / regras",
+      "FastAPI",
+      "Relatório"
+    ],
+    "stepsPt": [
+      "Recebe código autorizado ou arquivos públicos do GitHub.",
+      "Aplica regras determinísticas sem executar o código.",
+      "Persiste resultados e consulta metadados no OSV quando solicitado.",
+      "Apresenta severidade, localização e recomendações."
+    ],
+    "stepsEn": [
+      "Receives authorized code or public GitHub files.",
+      "Applies deterministic rules without executing code.",
+      "Persists results and queries OSV metadata when requested.",
+      "Presents severity, location and recommendations."
+    ],
+    "pos": [
+      [
+        65,
+        112
+      ],
+      [
+        190,
+        112
+      ],
+      [
+        315,
+        112
+      ],
+      [
+        445,
+        112
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "fraud",
+    "pt": "Real-time Fraud Detection",
+    "en": "Real-time Fraud Detection",
+    "groupPt": "Dados",
+    "groupEn": "Data",
+    "tech": "Python / FastAPI / React / TypeScript / SQLite",
+    "descPt": "Transações sintéticas, fila local, Random Forest, Isolation Forest e alertas via WebSocket.",
+    "descEn": "Synthetic transactions, a local queue, Random Forest, Isolation Forest and WebSocket alerts.",
+    "repo": "real-time-fraud-detection",
+    "nodes": [
+      "Gerador",
+      "Fila local",
+      "Scikit-learn",
+      "WebSocket"
+    ],
+    "stepsPt": [
+      "Gera transações sintéticas reproduzíveis.",
+      "Aplica backpressure e processa eventos.",
+      "Calcula risco e anomalias com modelos treinados em dados sintéticos.",
+      "Atualiza o painel e mantém o histórico SQLite."
+    ],
+    "stepsEn": [
+      "Generates reproducible synthetic transactions.",
+      "Applies backpressure and processes events.",
+      "Computes risk and anomalies using synthetic-trained models.",
+      "Updates the dashboard and persists SQLite history."
+    ],
+    "pos": [
+      [
+        65,
+        112
+      ],
+      [
+        190,
+        112
+      ],
+      [
+        315,
+        112
+      ],
+      [
+        445,
+        112
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "market",
+    "pt": "Market Intelligence AI",
+    "en": "Market Intelligence AI",
+    "groupPt": "Dados",
+    "groupEn": "Data",
+    "tech": "Python / FastAPI / React / TypeScript / SQLite",
+    "descPt": "ETL de preços, comparação por unidade em BRL, outliers e fontes. Dados sintéticos independentes.",
+    "descEn": "Price ETL, BRL comparisons by unit, outliers and provenance. Independent synthetic data.",
+    "repo": "market-intelligence-ai",
+    "nodes": [
+      "CSV",
+      "ETL",
+      "Estatística",
+      "React"
+    ],
+    "stepsPt": [
+      "Importa referências autorizadas com origem declarada.",
+      "Valida valores e normaliza produtos e unidades.",
+      "Calcula mediana e discrepâncias por coorte.",
+      "Filtra, compara e exporta referências rastreáveis."
+    ],
+    "stepsEn": [
+      "Imports authorized references with declared provenance.",
+      "Validates values and normalizes products and units.",
+      "Calculates cohort medians and statistical outliers.",
+      "Filters, compares and exports traceable references."
+    ],
+    "pos": [
+      [
+        65,
+        112
+      ],
+      [
+        190,
+        112
+      ],
+      [
+        315,
+        112
+      ],
+      [
+        445,
+        112
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "vision",
+    "pt": "AI Safety Vision",
+    "en": "AI Safety Vision",
+    "groupPt": "IA",
+    "groupEn": "AI",
+    "tech": "Python / FastAPI / React / TypeScript / SQLite",
+    "descPt": "Caixas, stream e avaliação por anotações. Fixtures explícitas; YOLO exige pesos de EPI configurados.",
+    "descEn": "Boxes, streaming and annotation evaluation. Explicit fixtures; YOLO requires configured PPE weights.",
+    "repo": "ai-safety-vision",
+    "nodes": [
+      "Imagem / vídeo",
+      "Adapter",
+      "FastAPI",
+      "React"
+    ],
+    "stepsPt": [
+      "Recebe arquivos autorizados ou cenas sintéticas originais.",
+      "Usa fixtures explícitas ou pesos YOLO locais opcionais.",
+      "Persiste eventos e calcula matching IoU de anotações.",
+      "Mostra caixas e limites; não é sistema certificado."
+    ],
+    "stepsEn": [
+      "Receives authorized files or original synthetic scenes.",
+      "Uses explicit fixtures or optional local YOLO weights.",
+      "Persists events and computes annotation IoU matching.",
+      "Shows boxes and limits; not a certified safety system."
+    ],
+    "pos": [
+      [
+        65,
+        112
+      ],
+      [
+        190,
+        112
+      ],
+      [
+        315,
+        112
+      ],
+      [
+        445,
+        112
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
 ]

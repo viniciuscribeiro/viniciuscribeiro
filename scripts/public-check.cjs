@@ -10,7 +10,7 @@ const assert = require('node:assert/strict');
     // Newly created files can reach the Pages CDN after the deployment completes.
     for (let attempt = 1; ; attempt++) {
       try {
-        for (const file of ['index.html','en.html','stream.html','refactor.html','store.html','orm.html','mesh.html']) {
+        for (const file of ['index.html','en.html','stream.html','refactor.html','store.html','orm.html','mesh.html','agents.html','knowledge.html','audit.html','fraud.html','market.html','vision.html']) {
           const response = await page.goto(new URL(file,base).href);
           assert.equal(response.status(),200);
           const resources=await page.locator('script[src]').evaluateAll(tags=>tags.map(t=>t.getAttribute('src')));
