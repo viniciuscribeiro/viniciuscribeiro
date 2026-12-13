@@ -23,7 +23,7 @@ jobs:
           mkdir public
           cp -r index.html site.css site.js assets public/
           python3 -m http.server 8765 --bind 127.0.0.1 --directory public > /tmp/portfolio-http.log 2>&1 &
-          npm install --prefix "$RUNNER_TEMP/vr-browser" --no-audit --no-fund playwright-core@1.56.1
+          npm install --prefix "$RUNNER_TEMP/vr-browser" --no-audit --no-fund playwright-core@1.56.1 axe-core@4.10.3
           NODE_PATH="$RUNNER_TEMP/vr-browser/node_modules" node scripts/browser-check.cjs
       - uses: actions/upload-artifact@v4
         if: always()

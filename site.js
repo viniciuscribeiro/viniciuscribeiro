@@ -147,3 +147,10 @@ reduce.addEventListener('change',()=>{paused=reduce.matches;motionLabel();schedu
 document.addEventListener('visibilitychange',schedule);
 if(ctx){draw();canvas.parentElement.classList.add('live');new IntersectionObserver(entries=>{onScreen=entries[0].isIntersecting;schedule();}).observe(canvas);}
 motionLabel();
+
+const entry = new URLSearchParams(location.search);
+if (entry.get('lang') === 'en' && !english()) $('#lang').click();
+if (entry.has('project')) dataReady.then(() => {
+  const requested = projectData.find(project => project.id === entry.get('project'));
+  if (requested) showProject(requested);
+});

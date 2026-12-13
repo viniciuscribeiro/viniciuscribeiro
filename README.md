@@ -13,6 +13,8 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal · full stack, análise de dados e IA aplicada">
 
+[**Abrir o portfólio interativo ↗**](https://viniciuscribeiro.github.io/viniciuscribeiro/) · [Open the portfolio in English ↗](https://viniciuscribeiro.github.io/viniciuscribeiro/?lang=en)
+
 ## Projetos que você pode explorar
 
 <a href="https://github.com/viniciuscribeiro/real-time-data-dashboard"><img src="./assets/card-stream.svg" width="48%" alt="Painel em tempo real · Python / RabbitMQ / MongoDB / React"></a> <a href="https://github.com/viniciuscribeiro/agente-cli-refatoracao"><img src="./assets/card-refactor.svg" width="48%" alt="Agente de refatoração · Python / Gemini / CLI"></a>
@@ -20,6 +22,10 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 <a href="https://github.com/viniciuscribeiro/tech-store-devops"><img src="./assets/card-store.svg" width="48%" alt="Tech Store · React / Node.js / FastAPI / Docker"></a> <a href="https://github.com/viniciuscribeiro/mini-orm-typescript"><img src="./assets/card-orm.svg" width="48%" alt="MiniORM · TypeScript / SQLite"></a>
 
 <a href="https://github.com/viniciuscribeiro/arquitetura-distribuida-docker"><img src="./assets/card-mesh.svg" width="48%" alt="Arquitetura distribuída · Flask / DNS / Redis / Docker"></a>
+
+**Explore os diagramas interativos**
+
+[Painel de eventos](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=stream#work) · [CLI de refatoração](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=refactor#work) · [Tech Store](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=store#work) · [MiniORM](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=orm#work) · [Sessões distribuídas](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=mesh#work)
 
 <details>
 <summary>O que observar no código de cada projeto</summary>
