@@ -150,7 +150,8 @@ motionLabel();
 
 const entry = new URLSearchParams(location.search);
 if (entry.get('lang') === 'en' && !english()) $('#lang').click();
-if (entry.has('project')) dataReady.then(() => {
-  const requested = projectData.find(project => project.id === entry.get('project'));
+const initialProject = root.dataset.startProject || entry.get('project');
+if (initialProject) dataReady.then(() => {
+  const requested = projectData.find(project => project.id === initialProject);
   if (requested) showProject(requested);
 });

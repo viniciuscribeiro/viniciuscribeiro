@@ -20,8 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Prepare static site
         run: |
-          mkdir public
-          cp -r index.html site.css site.js assets public/
+          python3 scripts/prepare_site.py
           python3 -m http.server 8765 --bind 127.0.0.1 --directory public > /tmp/portfolio-http.log 2>&1 &
           npm install --prefix "$RUNNER_TEMP/vr-browser" --no-audit --no-fund playwright-core@1.56.1 axe-core@4.10.3
           NODE_PATH="$RUNNER_TEMP/vr-browser/node_modules" node scripts/browser-check.cjs
@@ -38,6 +37,8 @@ jobs:
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: browser
+    outputs:
+      site: ${{ steps.deployment.outputs.page_url }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -49,3 +50,17 @@ jobs:
       - uses: actions/configure-pages@v5
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  verify-live:
+    if: github.ref == 'refs/heads/main'
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check public routes in Chrome
+        env:
+          PORTFOLIO_URL: ${{ needs.deploy.outputs.site }}
+        run: |
+          npm install --prefix "$RUNNER_TEMP/vr-live" --no-audit --no-fund playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/vr-live/node_modules" node scripts/public-check.cjs

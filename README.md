@@ -13,7 +13,7 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal · full stack, análise de dados e IA aplicada">
 
-[**Abrir o portfólio interativo ↗**](https://viniciuscribeiro.github.io/viniciuscribeiro/) · [Open the portfolio in English ↗](https://viniciuscribeiro.github.io/viniciuscribeiro/?lang=en)
+[**Abrir o portfólio interativo ↗**](https://viniciuscribeiro.github.io/viniciuscribeiro/) · [Open the portfolio in English ↗](https://viniciuscribeiro.github.io/viniciuscribeiro/en.html)
 
 ## Projetos que você pode explorar
 
@@ -25,7 +25,7 @@ Quanto de uma resposta de IA veio de um documento? Como um painel recebe uma tra
 
 **Explore os diagramas interativos**
 
-[Painel de eventos](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=stream#work) · [CLI de refatoração](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=refactor#work) · [Tech Store](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=store#work) · [MiniORM](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=orm#work) · [Sessões distribuídas](https://viniciuscribeiro.github.io/viniciuscribeiro/?project=mesh#work)
+[Painel de eventos](https://viniciuscribeiro.github.io/viniciuscribeiro/stream.html) · [CLI de refatoração](https://viniciuscribeiro.github.io/viniciuscribeiro/refactor.html) · [Tech Store](https://viniciuscribeiro.github.io/viniciuscribeiro/store.html) · [MiniORM](https://viniciuscribeiro.github.io/viniciuscribeiro/orm.html) · [Sessões distribuídas](https://viniciuscribeiro.github.io/viniciuscribeiro/mesh.html)
 
 <details>
 <summary>O que observar no código de cada projeto</summary>
